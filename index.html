@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz - Riforma e Controriforma</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ece9e6, #ffffff);
+      margin: 0;
+      padding: 20px;
+      color: #222;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      text-align: center;
+      color: #8b0000;
+    }
+
+    .question {
+      margin-bottom: 25px;
+      padding: 15px;
+      border-left: 5px solid #8b0000;
+      background: #f8f8f8;
+      border-radius: 10px;
+    }
+
+    button {
+      display: block;
+      margin: 20px auto;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 10px;
+      background: #8b0000;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #b30000;
+    }
+
+    #result {
+      text-align: center;
+      font-size: 22px;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+
+    .idea {
+      margin-top: 40px;
+      padding: 20px;
+      background: #fff3cd;
+      border-radius: 15px;
+      border: 2px solid #ffcc00;
+    }
+
+    .idea h2 {
+      color: #8b0000;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Quiz Avanzato: Riforma Protestante e Controriforma</h1>
+
+  <form id="quizForm">
+
+    <div class="question">
+      <p><strong>1. Quale fu una delle principali cause della Riforma Protestante?</strong></p>
+      <label><input type="radio" name="q1" value="a"> La crisi del commercio europeo</label><br>
+      <label><input type="radio" name="q1" value="b"> La corruzione del clero e la vendita delle indulgenze</label><br>
+      <label><input type="radio" name="q1" value="c"> La caduta di Costantinopoli</label>
+    </div>
+
+    <div class="question">
+      <p><strong>2. In quale anno Martin Lutero pubblicò le 95 tesi?</strong></p>
+      <label><input type="radio" name="q2" value="a"> 1492</label><br>
+      <label><input type="radio" name="q2" value="b"> 1517</label><br>
+      <label><input type="radio" name="q2" value="c"> 1555</label>
+    </div>
+
+    <div class="question">
+      <p><strong>3. Quale principio sosteneva Lutero?</strong></p>
+      <label><input type="radio" name="q3" value="a"> La salvezza attraverso la fede</label><br>
+      <label><input type="radio" name="q3" value="b"> La salvezza attraverso le opere</label><br>
+      <label><input type="radio" name="q3" value="c"> L'autorità assoluta del papa</label>
+    </div>
+
+    <div class="question">
+      <p><strong>4. Quale sacramento mantenne Lutero?</strong></p>
+      <label><input type="radio" name="q4" value="a"> Solo battesimo ed eucaristia</label><br>
+      <label><input type="radio" name="q4" value="b"> Tutti e sette i sacramenti</label><br>
+      <label><input type="radio" name="q4" value="c"> Nessun sacramento</label>
+    </div>
+
+    <div class="question">
+      <p><strong>5. Dove si diffuse soprattutto il Calvinismo?</strong></p>
+      <label><input type="radio" name="q5" value="a"> Germania</label><br>
+      <label><input type="radio" name="q5" value="b"> Francia, Paesi Bassi e Svizzera</label><br>
+      <label><input type="radio" name="q5" value="c"> Russia</label>
+    </div>
+
+    <div class="question">
+      <p><strong>6. Quale teoria era centrale nel pensiero di Giovanni Calvino?</strong></p>
+      <label><input type="radio" name="q6" value="a"> Predestinazione</label><br>
+      <label><input type="radio" name="q6" value="b"> Eliocentrismo</label><br>
+      <label><input type="radio" name="q6" value="c"> Umanesimo</label>
+    </div>
+
+    <div class="question">
+      <p><strong>7. Quale documento condannò ufficialmente Lutero?</strong></p>
+      <label><input type="radio" name="q7" value="a"> Editto di Worms</label><br>
+      <label><input type="radio" name="q7" value="b"> Magna Carta</label><br>
+      <label><input type="radio" name="q7" value="c"> Concordato di Worms</label>
+    </div>
+
+    <div class="question">
+      <p><strong>8. Quale obiettivo aveva il Concilio di Trento?</strong></p>
+      <label><input type="radio" name="q8" value="a"> Unificare protestanti e ortodossi</label><br>
+      <label><input type="radio" name="q8" value="b"> Riformare la Chiesa cattolica e contrastare il protestantesimo</label><br>
+      <label><input type="radio" name="q8" value="c"> Eliminare il papato</label>
+    </div>
+
+    <div class="question">
+      <p><strong>9. Chi fondò la Compagnia di Gesù?</strong></p>
+      <label><input type="radio" name="q9" value="a"> Ignazio di Loyola</label><br>
+      <label><input type="radio" name="q9" value="b"> Erasmo da Rotterdam</label><br>
+      <label><input type="radio" name="q9" value="c"> Tommaso Moro</label>
+    </div>
+
+    <div class="question">
+      <p><strong>10. Cosa significava il principio “cuius regio, eius religio”?</strong></p>
+      <label><input type="radio" name="q10" value="a"> Ogni cittadino sceglieva liberamente la religione</label><br>
+      <label><input type="radio" name="q10" value="b"> La religione del sovrano diventava quella dello Stato</label><br>
+      <label><input type="radio" name="q10" value="c"> Tutte le religioni erano vietate</label>
+    </div>
+
+    <div class="question">
+      <p><strong>11. Quale re inglese diede origine all'Anglicanesimo?</strong></p>
+      <label><input type="radio" name="q11" value="a"> Enrico VIII</label><br>
+      <label><input type="radio" name="q11" value="b"> Luigi XIV</label><br>
+      <label><input type="radio" name="q11" value="c"> Filippo II</label>
+    </div>
+
+    <div class="question">
+      <p><strong>12. Quale strumento utilizzò la Controriforma per controllare le idee considerate eretiche?</strong></p>
+      <label><input type="radio" name="q12" value="a"> La Santa Inquisizione</label><br>
+      <label><input type="radio" name="q12" value="b"> Il feudalesimo</label><br>
+      <label><input type="radio" name="q12" value="c"> Il parlamentarismo</label>
+    </div>
+
+    <button type="button" onclick="checkQuiz()">Controlla Risposte</button>
+  </form>
+
+  <div id="result"></div>
+
+
+<script>
+function checkQuiz() {
+  const answers = {
+    q1: 'b',
+    q2: 'b',
+    q3: 'a',
+    q4: 'a',
+    q5: 'b',
+    q6: 'a',
+    q7: 'a',
+    q8: 'b',
+    q9: 'a',
+    q10: 'b',
+    q11: 'a',
+    q12: 'a'
+  };
+
+  let score = 0;
+
+  for (let q in answers) {
+    const selected = document.querySelector(`input[name="${q}"]:checked`);
+    if (selected && selected.value === answers[q]) {
+      score++;
+    }
+  }
+
+  document.getElementById('result').innerHTML =
+    `Hai ottenuto <span style="color:#8b0000">${score}/10</span>!`;
+}
+</script>
+
+</body>
+</html>
